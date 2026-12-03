@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/pXtJmCPfvcL2R3ugCj/giphy.gif" alt="shirakami fubuki waving" width="320">
+  <img src="https://media.giphy.com/media/fe2BOeZ805eC9lXBbw/giphy.gif" alt="mumei absolute cinema" width="320">
 </p>
 
-<h3 align="center">konbukii~ i'm jeremy</h3>
 <p align="center">IB senior · still making the game i started in grade 9</p>
 
 ### 🏢 companies
